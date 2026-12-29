@@ -20,6 +20,7 @@
 ## Market Research
 - [SparkToro](https://sparktoro.com) — Audience research: where your customers hang out online.
 - [Similarweb](https://similarweb.com) — Competitor traffic & market sizing.
+- [UpvotePulse](https://upvotepulse.com/) — Independent read-only Reddit public data API and keyword monitoring for audience and demand research.
 - [Wynter](https://wynter.com) — B2B messaging research with real buyers.
 
 ## Trend Discovery
